@@ -132,6 +132,8 @@ The data plane handles all latency-critical request processing:
 - **Log Query.** AWS Glue catalogues the S3 data lake; Athena provides ad-hoc SQL for compliance investigations and security incident triage.
 - **SIEM Integration.** Structured JSON events emitted to Splunk, Datadog, or native Amazon Security Lake via Kinesis connector for SOC visibility.
 
+<img width="1200" height="896" alt="SoftwareArchitecture-AWS" src="https://github.com/user-attachments/assets/68d357c7-75c4-4473-bbef-16754673751b" />
+
 _Figure 3: AetherGuard AI AWS SaaS architecture._
 
 ## 5.4 OpenAPI Specification (Excerpt)
