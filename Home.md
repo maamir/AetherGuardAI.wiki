@@ -55,7 +55,7 @@ Each request traverses a deterministic seven-stage pipeline:
 
 _Table 1: AetherGuard AI seven-stage request processing pipeline._
 
-<img width="372" height="278" alt="image" src="https://github.com/user-attachments/assets/8961e7f7-508a-4a61-80dd-f60a8d900ba0" />
+<img width="372" height="278" alt="image" align="center" src="https://github.com/user-attachments/assets/8961e7f7-508a-4a61-80dd-f60a8d900ba0" />
 
 _Figure 1: AetherGuard AI high-level request flow. Prompts traverse injection/PII scans and AetherSign signing before reaching the LLM; responses pass hallucination and toxicity checks before egress._
 
@@ -132,7 +132,7 @@ The data plane handles all latency-critical request processing:
 - **Log Query.** AWS Glue catalogues the S3 data lake; Athena provides ad-hoc SQL for compliance investigations and security incident triage.
 - **SIEM Integration.** Structured JSON events emitted to Splunk, Datadog, or native Amazon Security Lake via Kinesis connector for SOC visibility.
 
-<img width="1200" height="896" alt="SoftwareArchitecture-AWS" src="https://github.com/user-attachments/assets/68d357c7-75c4-4473-bbef-16754673751b" />
+<img width="1250" height="896" alt="SoftwareArchitecture-AWS" src="https://github.com/user-attachments/assets/68d357c7-75c4-4473-bbef-16754673751b" />
 
 _Figure 3: AetherGuard AI AWS SaaS architecture._
 
